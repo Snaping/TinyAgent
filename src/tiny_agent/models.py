@@ -12,7 +12,20 @@ streaming_queue = asyncio.Queue[str | None]()
 
 LLM_ERROR_TOKEN = "###LLM_ERROR_TOKEN###"
 
-TINY_AGENT_DIR = os.path.expanduser("~/Library/Application Support/TinyAgent")
+def _get_default_config_dir() -> str:
+    """Get the default config directory based on the current platform."""
+    import platform as plat
+    if os.name == "nt":  # Windows
+        return os.path.join(
+            os.environ.get("APPDATA", os.path.expanduser("~")), "TinyAgent"
+        )
+    elif plat.system() == "Darwin":
+        return os.path.expanduser("~/Library/Application Support/TinyAgent")
+    else:  # Linux and others
+        return os.path.expanduser("~/.config/tinyagent")
+
+
+TINY_AGENT_DIR = _get_default_config_dir()
 
 Tokenizer = PreTrainedTokenizer | PreTrainedTokenizerFast | Encoding
 

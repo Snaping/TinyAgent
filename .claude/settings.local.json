@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/WorkSpace/Agent/MultiSoloSpace/612/TinyAgent/$USERPROFILE/.claude/**)",
+      "Bash(mkdir -p \"$USERPROFILE/.claude/plans/\")",
+      "Bash(python:*)",
+      "Bash(mkdir -p /home/user/.claude/plans)",
+      "Read(//home/user/.claude/**)",
+      "Bash(ver)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
