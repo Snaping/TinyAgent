@@ -11,7 +11,7 @@ from typing_extensions import TypedDict
 
 from src.tiny_agent.config import DEFAULT_OPENAI_EMBEDDING_MODEL
 from src.tiny_agent.models import TinyAgentToolName
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 
 TOOLRAG_DIR_PATH = os.path.dirname(os.path.abspath(__file__))
 

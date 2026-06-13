@@ -24,7 +24,7 @@ from langchain.utilities.asyncio import asyncio_timeout
 from langchain.utils.input import get_color_mapping
 
 from src.chains.chain import Chain
-from src.tools.base import BaseTool
+from src.tools._vendored_tool import BaseTool
 from src.utils.logger_utils import log
 
 logger = logging.getLogger(__name__)

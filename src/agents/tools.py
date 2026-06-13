@@ -6,7 +6,7 @@ from langchain.callbacks.manager import (
 )
 from langchain.tools import BaseTool
 
-from src.tools.base import Tool, tool
+from src.tools._vendored_tool import Tool, tool
 
 
 class InvalidTool(BaseTool):

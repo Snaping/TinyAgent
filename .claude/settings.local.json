@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip list)",
+      "Bash(python -c \":*)",
+      "Bash(python -m pytest -q)",
+      "Bash(python -c \"from src.tools.registry import registry; import src.tools.macos; registry.discover_and_load\\(''src.tools.macos''\\); tools = registry.get_all_tools\\(\\); print\\(''TOOL COUNT:'', len\\(tools\\)\\); print\\(''NAMES:'', sorted\\(t.name for t in tools\\)\\)\")"
+    ]
+  }
+}

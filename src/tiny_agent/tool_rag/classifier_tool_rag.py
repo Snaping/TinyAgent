@@ -13,7 +13,7 @@ from transformers import (
 
 from src.tiny_agent.models import TinyAgentToolName
 from src.tiny_agent.tool_rag.base_tool_rag import BaseToolRAG, ToolRAGResult
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 
 
 class ClassifierToolRAG(BaseToolRAG):

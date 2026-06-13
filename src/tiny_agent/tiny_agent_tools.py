@@ -15,7 +15,7 @@ from src.tiny_agent.sub_agents.compose_email_agent import ComposeEmailAgent
 from src.tiny_agent.sub_agents.notes_agent import NotesAgent
 from src.tiny_agent.sub_agents.pdf_summarizer_agent import PDFSummarizerAgent
 from src.tiny_agent.tools.zoom import Zoom
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 
 
 def get_datetime(date: str | None) -> datetime.datetime | None:

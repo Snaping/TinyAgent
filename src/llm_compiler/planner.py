@@ -21,7 +21,7 @@ from src.llm_compiler.output_parser import (
 )
 from src.llm_compiler.task_fetching_unit import Task
 from src.tiny_agent.models import LLM_ERROR_TOKEN, streaming_queue
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 from src.utils.logger_utils import log
 
 JOIN_DESCRIPTION = (

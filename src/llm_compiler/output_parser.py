@@ -6,7 +6,7 @@ from langchain.agents.agent import AgentOutputParser
 from langchain.schema import OutputParserException
 
 from src.llm_compiler.task_fetching_unit import Task
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 
 THOUGHT_PATTERN = r"Thought: ([^\n]*)"
 ACTION_PATTERN = r"\s*\n*(\d+)\. (\w+)\((.*)\)(\s*#\w+\n)?"

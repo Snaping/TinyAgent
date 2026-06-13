@@ -8,7 +8,7 @@ from src.llm_compiler.constants import (
     SUMMARY_RESULT,
 )
 from src.tiny_agent.models import TinyAgentToolName
-from src.tools.base import StructuredTool, Tool
+from src.tools._vendored_tool import StructuredTool, Tool
 from src.utils.logger_utils import log
 
 NOW = datetime.datetime.now()
